@@ -27,11 +27,6 @@
 **Machine learning:** `Random Forest` · `Model Evaluation (AUC-ROC, F1)`
 **Algorithms:** `Graph Algorithms` · `Brute Force` · `Backtracking` · `Branch-and-Bound` · `Greedy Heuristics`
 
-### Robotics & Vision
-![Robotics](https://skillicons.dev/icons?i=raspberrypi)
-
-`Raspberry Pi` · `YOLO11n` · `QR Decoding (pyzbar)` · `Sensor Integration`
-
 ### Tools
 ![Tools](https://skillicons.dev/icons?i=git,github,vscode)
 
