@@ -129,8 +129,6 @@ Greedy heuristics and exact algorithms for an NP-hard problem, compared on time,
 
 </details>
 
-<p align="center"><sub>University course projects. Some are still in progress.</sub></p>
-
 ---
 
 ## 💌 Contact
