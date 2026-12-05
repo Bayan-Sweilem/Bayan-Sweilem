@@ -26,7 +26,7 @@ Outside class, I join coding competitions. In IEEEXtreme 2026, my team placed in
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Languages & Data
 ![Languages](https://skillicons.dev/icons?i=py,c,cpp,r,mongodb,mysql,pandas,numpy)
@@ -62,7 +62,7 @@ Outside class, I join coding competitions. In IEEEXtreme 2026, my team placed in
 <tr>
 <td width="50%" valign="top">
 
-**🧬 Genetic Variant Pathogenicity Prediction**
+** Genetic Variant Pathogenicity Prediction**
 Big Data course · 2026
 
 Classified human genetic variants as pathogenic or benign using ClinVar data, in a team of 3.
@@ -72,7 +72,7 @@ Classified human genetic variants as pathogenic or benign using ClinVar data, in
 </td>
 <td width="50%" valign="top">
 
-**🤖 G.U.I.D.E.**
+** G.U.I.D.E.**
 Robotics Programming course · in progress
 
 A Raspberry Pi robot that guides students to classrooms using a graph-based map with QR-code checkpoints.
@@ -84,7 +84,7 @@ A Raspberry Pi robot that guides students to classrooms using a graph-based map 
 <tr>
 <td width="50%" valign="top">
 
-**✈️ Airline Operational Intelligence**
+** Airline Operational Intelligence**
 Data Visualisation course · in progress
 
 Analyzing 2025 U.S. flight data to study delays, cancellations, and diversions, in a group project.
@@ -94,7 +94,7 @@ Analyzing 2025 U.S. flight data to study delays, cancellations, and diversions, 
 </td>
 <td width="50%" valign="top">
 
-**🧩 Vertex Cover: Heuristic and Exact Algorithms**
+** Vertex Cover: Heuristic and Exact Algorithms**
 Algorithms course · Fall 2026
 
 Greedy heuristics and exact algorithms for an NP-hard problem, compared on time, scalability, and accuracy, in a team of 4.
@@ -106,7 +106,7 @@ Greedy heuristics and exact algorithms for an NP-hard problem, compared on time,
 </table>
 
 <details>
-<summary>🧬 Genetic Variant Prediction: technical highlights</summary>
+<summary> Genetic Variant Prediction: technical highlights</summary>
 
 - Processed the data with MongoDB and PySpark/SparkSQL.
 - Trained a Random Forest model: AUC-ROC about 0.88, F1 about 0.79.
@@ -114,7 +114,7 @@ Greedy heuristics and exact algorithms for an NP-hard problem, compared on time,
 </details>
 
 <details>
-<summary>🤖 G.U.I.D.E.: technical highlights</summary>
+<summary> G.U.I.D.E.: technical highlights</summary>
 
 - YOLO11n for real-time obstacle detection.
 - Ultrasonic, wheel encoder, and IMU sensors, with laptop control over Wi-Fi.
@@ -122,7 +122,7 @@ Greedy heuristics and exact algorithms for an NP-hard problem, compared on time,
 </details>
 
 <details>
-<summary>🗄️ Multi-Robot Disaster Search and Rescue: technical highlights</summary>
+<summary> Multi-Robot Disaster Search and Rescue: technical highlights</summary>
 
 - A relational database for coordinating multiple robots, in a team of 5.
 - ER diagram, normalized tables, and SQL queries for robot tracking and mission reports.
