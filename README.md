@@ -38,8 +38,6 @@
 - ✈️ **Airline Operational Intelligence**: flight delay analysis and visualisation
 - 🧩 **Vertex Cover**: heuristic and exact algorithms in Python
 
-## 🏆 Activities
-- IEEEXtreme 2026: 24-hour global coding competition, top 33.3% of 8,000+ teams
 
 ## 💌 Contact
 - 💼 LinkedIn: [Bayan Sweilem](https://www.linkedin.com/in/bayan-sweilem-418124357/)
