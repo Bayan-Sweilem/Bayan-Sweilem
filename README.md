@@ -1,57 +1,139 @@
 <div align="center">
 
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:F5E6D3,100:E8B4A0&height=200&section=header&text=Turning%20data%20into%20clear%20answers&fontSize=34&fontColor=6B4F3F&animation=fadeIn&fontAlignY=35)
+<img src="banner.svg" alt="Bayan Sweilem banner" width="100%">
 
-[![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=C08552&center=true&vCenter=true&width=550&lines=Data+Science+%26+AI+Student;Python+%7C+SQL+%7C+Big+Data+%7C+Robotics;Turning+data+into+answers)](https://github.com/Bayan-Sweilem)
+<br>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Bayan-Sweilem&color=D98E73&style=flat)
+![Student](https://img.shields.io/badge/Student-PSUT-B79CE0?style=flat-square&labelColor=1A1D3A)
+![Focus](https://img.shields.io/badge/Focus-Data_%26_AI-E56B9B?style=flat-square&labelColor=1A1D3A)
+![Mindset](https://img.shields.io/badge/Mindset-Code,_Build,_Learn-F2A487?style=flat-square&labelColor=1A1D3A)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-6C8EE6?style=flat-square&logo=linkedin&logoColor=white&labelColor=1A1D3A)](https://www.linkedin.com/in/bayan-sweilem-418124357/)
+[![GitHub](https://img.shields.io/badge/GitHub-Repositories-B79CE0?style=flat-square&logo=github&logoColor=white&labelColor=1A1D3A)](https://github.com/Bayan-Sweilem?tab=repositories)
+[![Email](https://img.shields.io/badge/Email-Contact-E56B9B?style=flat-square&logo=gmail&logoColor=white&labelColor=1A1D3A)](mailto:bayan.sweilem@gmail.com)
 
 </div>
 
-## 🧸 About Me
-- 🎓 3rd-year Data Science & AI student at PSUT, Jordan
-- 📅 Graduating in 2028
-- 🤖 Interested in data, big data, and robotics
-- ☕ I enjoy turning data into something clear and useful
+---
 
-## 🌷 Skills
+## ✦ About Me
 
-### 💻 Programming
-![Programming](https://skillicons.dev/icons?i=py,c,cpp,r&theme=light)
+I'm **Bayan Sweilem**, a **Data Science & AI student** at **Princess Sumaya University for Technology (PSUT)** in Amman, Jordan.
 
-![SQL](https://img.shields.io/badge/SQL-D98E73?style=flat-square) ![Oracle SQL](https://img.shields.io/badge/Oracle_SQL-C08552?style=flat-square&logo=oracle&logoColor=white)
+I enjoy turning data into something clear and useful, from big data pipelines to small robots. My interests include **data science, machine learning, big data, and robotics**.
 
-### 🗄️ Data & Databases
-![Data](https://skillicons.dev/icons?i=mongodb,mysql,pandas,numpy&theme=light)
+Outside class, I join coding competitions. In IEEEXtreme 2026, my team placed in the top 33.3% of 8,000+ teams worldwide.
 
-![PySpark](https://img.shields.io/badge/PySpark-E8A87C?style=flat-square&logo=apachespark&logoColor=white) ![SparkSQL](https://img.shields.io/badge/SparkSQL-D98E73?style=flat-square&logo=apachespark&logoColor=white) ![Data Visualization](https://img.shields.io/badge/Data_Visualization-C08552?style=flat-square) ![Data Quality Audit](https://img.shields.io/badge/Data_Quality_Audit-E8A87C?style=flat-square)
+---
 
-### 🧠 Machine Learning
-![Random Forest](https://img.shields.io/badge/Random_Forest-D98E73?style=flat-square) ![Model Evaluation](https://img.shields.io/badge/Model_Evaluation-C08552?style=flat-square) ![AUC-ROC](https://img.shields.io/badge/AUC--ROC-E8A87C?style=flat-square) ![F1](https://img.shields.io/badge/F1_Score-D98E73?style=flat-square)
+## 🛠️ Tech Stack
 
-### 🧩 Algorithms
-![Graph Algorithms](https://img.shields.io/badge/Graph_Algorithms-C08552?style=flat-square) ![Brute Force](https://img.shields.io/badge/Brute_Force-E8A87C?style=flat-square) ![Backtracking](https://img.shields.io/badge/Backtracking-D98E73?style=flat-square) ![Branch and Bound](https://img.shields.io/badge/Branch--and--Bound-C08552?style=flat-square) ![Greedy Heuristics](https://img.shields.io/badge/Greedy_Heuristics-E8A87C?style=flat-square)
+### Languages & Data
+![Languages](https://skillicons.dev/icons?i=py,c,cpp,r,mongodb,mysql,pandas,numpy)
 
-### 🤖 Robotics & Vision
-![Robotics](https://skillicons.dev/icons?i=raspberrypi&theme=light)
+**Programming:** `Python` · `C` · `C++` · `R` · `SQL` · `Oracle SQL`
+**Data:** `MongoDB` · `PySpark` · `SparkSQL` · `pandas` · `NumPy`
 
-![YOLO11n](https://img.shields.io/badge/YOLO11n-D98E73?style=flat-square) ![pyzbar](https://img.shields.io/badge/QR_Decoding_(pyzbar)-C08552?style=flat-square) ![Sensors](https://img.shields.io/badge/Sensor_Integration-E8A87C?style=flat-square)
+### Machine Learning & Algorithms
+**Machine learning:** `Random Forest` · `Model Evaluation (AUC-ROC, F1)`
+**Algorithms:** `Graph Algorithms` · `Brute Force` · `Backtracking` · `Branch-and-Bound` · `Greedy Heuristics`
 
-### 🛠️ Tools
-![Tools](https://skillicons.dev/icons?i=git,github,vscode&theme=light)
+### Robotics & Vision
+![Robotics](https://skillicons.dev/icons?i=raspberrypi)
 
-![Jupyter](https://img.shields.io/badge/Jupyter-D98E73?style=flat-square&logo=jupyter&logoColor=white)
+`Raspberry Pi` · `YOLO11n` · `QR Decoding (pyzbar)` · `Sensor Integration`
 
-### 🌍 Languages
-![Arabic](https://img.shields.io/badge/Arabic-C08552?style=flat-square) ![English](https://img.shields.io/badge/English-E8A87C?style=flat-square)
+### Tools
+![Tools](https://skillicons.dev/icons?i=git,github,vscode)
 
-## 🍪 Projects
-- 🧬 **Genetic Variant Pathogenicity Prediction**: Python, MongoDB, PySpark, Random Forest
-- 🤖 **G.U.I.D.E.**: a Raspberry Pi robot that guides students to classrooms
-- ✈️ **Airline Operational Intelligence**: flight delay analysis and visualisation
-- 🧩 **Vertex Cover**: heuristic and exact algorithms in Python
+`Git` · `GitHub` · `Visual Studio Code` · `Jupyter`
 
+### Technical Foundations
+`Databases` · `Algorithms` · `Data Visualization` · `Data Quality Audit` · `Artificial Intelligence` · `Robotics Programming`
+
+### Languages
+`Arabic` · `English`
+
+---
+
+## 📂 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🧬 Genetic Variant Pathogenicity Prediction**
+Big Data course · 2026
+
+Classified human genetic variants as pathogenic or benign using ClinVar data, in a team of 3.
+
+`Python` `MongoDB` `PySpark` `Random Forest`
+
+</td>
+<td width="50%" valign="top">
+
+**🤖 G.U.I.D.E.**
+Robotics Programming course · in progress
+
+A Raspberry Pi robot that guides students to classrooms using a graph-based map with QR-code checkpoints.
+
+`Raspberry Pi` `YOLO11n` `pyzbar`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**✈️ Airline Operational Intelligence**
+Data Visualisation course · in progress
+
+Analyzing 2025 U.S. flight data to study delays, cancellations, and diversions, in a group project.
+
+`Python` `Data Visualization`
+
+</td>
+<td width="50%" valign="top">
+
+**🧩 Vertex Cover: Heuristic and Exact Algorithms**
+Algorithms course · Fall 2026
+
+Greedy heuristics and exact algorithms for an NP-hard problem, compared on time, scalability, and accuracy, in a team of 4.
+
+`Python` `Backtracking` `Branch-and-Bound`
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary>🧬 Genetic Variant Prediction: technical highlights</summary>
+
+- Processed the data with MongoDB and PySpark/SparkSQL.
+- Trained a Random Forest model: AUC-ROC about 0.88, F1 about 0.79.
+
+</details>
+
+<details>
+<summary>🤖 G.U.I.D.E.: technical highlights</summary>
+
+- YOLO11n for real-time obstacle detection.
+- Ultrasonic, wheel encoder, and IMU sensors, with laptop control over Wi-Fi.
+
+</details>
+
+<details>
+<summary>🗄️ Multi-Robot Disaster Search and Rescue: technical highlights</summary>
+
+- A relational database for coordinating multiple robots, in a team of 5.
+- ER diagram, normalized tables, and SQL queries for robot tracking and mission reports.
+
+</details>
+
+<p align="center"><sub>University course projects. Some are still in progress.</sub></p>
+
+---
 
 ## 💌 Contact
+
 - 💼 LinkedIn: [Bayan Sweilem](https://www.linkedin.com/in/bayan-sweilem-418124357/)
 - 📧 Email: bayan.sweilem@gmail.com
