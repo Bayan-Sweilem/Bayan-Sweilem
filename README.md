@@ -1,5 +1,6 @@
+# Bayan Sweilem
 
-Data Science & AI student at Princess Sumaya University for Technology (PSUT), Jordan 🇯🇴
+Data Science & AI student at Princess Sumaya University for Technology (PSUT), Jordan
 
 I'm in my third year and I'm building my skills in data, programming, and AI. I enjoy turning data into something clear and useful.
 
