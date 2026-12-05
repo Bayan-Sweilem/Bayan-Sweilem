@@ -43,7 +43,7 @@
 <tr>
 <td width="50%" valign="top">
 
-** Genetic Variant Pathogenicity Prediction**
+ Genetic Variant Pathogenicity Prediction
 Big Data course · 2026
 
 Classified human genetic variants as pathogenic or benign using ClinVar data, in a team of 3.
@@ -53,7 +53,7 @@ Classified human genetic variants as pathogenic or benign using ClinVar data, in
 </td>
 <td width="50%" valign="top">
 
-** G.U.I.D.E.**
+ G.U.I.D.E.
 Robotics Programming course · in progress
 
 A Raspberry Pi robot that guides students to classrooms using a graph-based map with QR-code checkpoints.
@@ -65,7 +65,7 @@ A Raspberry Pi robot that guides students to classrooms using a graph-based map 
 <tr>
 <td width="50%" valign="top">
 
-** Airline Operational Intelligence**
+ Airline Operational Intelligence
 Data Visualisation course · in progress
 
 Analyzing 2025 U.S. flight data to study delays, cancellations, and diversions, in a group project.
@@ -75,7 +75,7 @@ Analyzing 2025 U.S. flight data to study delays, cancellations, and diversions, 
 </td>
 <td width="50%" valign="top">
 
-** Vertex Cover: Heuristic and Exact Algorithms**
+ Vertex Cover: Heuristic and Exact Algorithms
 Algorithms course · Fall 2026
 
 Greedy heuristics and exact algorithms for an NP-hard problem, compared on time, scalability, and accuracy, in a team of 4.
