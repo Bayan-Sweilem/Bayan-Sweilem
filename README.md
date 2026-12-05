@@ -15,17 +15,6 @@
 </div>
 
 ---
-
-## ✦ About Me
-
-I'm **Bayan Sweilem**, a **Data Science & AI student** at **Princess Sumaya University for Technology (PSUT)** in Amman, Jordan.
-
-I enjoy turning data into something clear and useful, from big data pipelines to small robots. My interests include **data science, machine learning, big data, and robotics**.
-
-Outside class, I join coding competitions. In IEEEXtreme 2026, my team placed in the top 33.3% of 8,000+ teams worldwide.
-
----
-
 ##  Tech Stack
 
 ### Languages & Data
@@ -50,9 +39,6 @@ Outside class, I join coding competitions. In IEEEXtreme 2026, my team placed in
 
 ### Technical Foundations
 `Databases` · `Algorithms` · `Data Visualization` · `Data Quality Audit` · `Artificial Intelligence` · `Robotics Programming`
-
-### Languages
-`Arabic` · `English`
 
 ---
 
