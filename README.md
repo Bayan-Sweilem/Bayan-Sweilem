@@ -1,6 +1,6 @@
 <div align="center">
 
-![Banner](banner.svg)
+![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:F5E6D3,100:E8B4A0&height=200&section=header&text=Turning%20data%20into%20clear%20answers&fontSize=34&fontColor=6B4F3F&animation=fadeIn&fontAlignY=35)
 
 [![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=C08552&center=true&vCenter=true&width=550&lines=Data+Science+%26+AI+Student;Python+%7C+SQL+%7C+Big+Data+%7C+Robotics;Turning+data+into+answers)](https://github.com/Bayan-Sweilem)
 
@@ -24,7 +24,7 @@
 ### 🗄️ Data & Databases
 ![Data](https://skillicons.dev/icons?i=mongodb,mysql,pandas,numpy&theme=light)
 
-![PySpark](https://img.shields.io/badge/PySpark-E8A87C?style=flat-square&logo=apachespark&logoColor=white) ![SparkSQL](https://img.shields.io/badge/SparkSQL-D98E73?style=flat-square&logo=apachespark&logoColor=white) ![Data Visualization](https://img.shields.io/badge/Data_Visualization-C08552?style=flat-square) ![Data Cleaning](https://img.shields.io/badge/Data_Quality_Audit-E8A87C?style=flat-square)
+![PySpark](https://img.shields.io/badge/PySpark-E8A87C?style=flat-square&logo=apachespark&logoColor=white) ![SparkSQL](https://img.shields.io/badge/SparkSQL-D98E73?style=flat-square&logo=apachespark&logoColor=white) ![Data Visualization](https://img.shields.io/badge/Data_Visualization-C08552?style=flat-square) ![Data Quality Audit](https://img.shields.io/badge/Data_Quality_Audit-E8A87C?style=flat-square)
 
 ### 🧠 Machine Learning
 ![Random Forest](https://img.shields.io/badge/Random_Forest-D98E73?style=flat-square) ![Model Evaluation](https://img.shields.io/badge/Model_Evaluation-C08552?style=flat-square) ![AUC-ROC](https://img.shields.io/badge/AUC--ROC-E8A87C?style=flat-square) ![F1](https://img.shields.io/badge/F1_Score-D98E73?style=flat-square)
