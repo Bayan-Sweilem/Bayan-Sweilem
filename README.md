@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="banner-v2.svg" alt="Data and AI banner" width="100%">
-
 <br>
 
 ![Student](https://img.shields.io/badge/Student-PSUT-B79CE0?style=flat-square&labelColor=1A1D3A)
